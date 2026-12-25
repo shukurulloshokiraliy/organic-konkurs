@@ -25,7 +25,7 @@ function Demo() {
     <>
       <nav className="demo-bar">{TABS.map(([id, label]) => <button key={id} aria-pressed={view === id} onClick={() => show(id)}>{label}</button>)}</nav>
       {view === 'admin' ? <Admin key={run} /> : <Contest key={run} />}
-      <p className="demo-note">Namuna. Ma'lumot saqlanmaydi, admindagi odamlar o'ylab topilgan. Qayta o'ynash uchun tepadagi tugmani bosing.</p>
+      <p className="demo-note">Namuna. Ma'lumot saqlanmaydi, admindagi odamlar o'ylab topilgan, Excel esa faqat haqiqiy saytda yuklanadi. Qayta o'ynash uchun tepadagi tugmani bosing.</p>
     </>
   );
 }

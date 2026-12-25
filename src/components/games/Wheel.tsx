@@ -4,6 +4,7 @@ import type { Kind } from '../../lib/api';
 import { buildSegments, segmentAt, shortLabel, stopAngle, type GameProps } from '../../lib/games';
 import { useI18n } from '../../lib/i18n';
 import { tick } from '../../lib/sound';
+import { LogoMark } from '../Logo';
 import PrizeIcon from '../PrizeIcon';
 
 const FILL: Record<Kind, [string, string]> = {
@@ -69,7 +70,7 @@ export default function Wheel({ prizes, won, phase, disabled, onStart, onFinish 
         <path d="M30 34V62" stroke="#fff" strokeWidth="2.500" strokeLinecap="round" />
       </svg>
       <button type="button" className="hub" disabled={disabled} onClick={() => onStart()} aria-label={t.games.wheel.cta}>
-        <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M24 38C22 26 14 22 3 21C5 33 13 38 24 38Z" fill="#8bc53f" /><path d="M24 38C20 20 27 6 45 2C47 22 40 35 24 38Z" fill="#1b5e3e" /></svg>
+        <LogoMark />
       </button>
     </div>
   );

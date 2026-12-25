@@ -34,4 +34,4 @@ Hozir har bir ishtirokchi yutadi, 135 kishidan keyin sovg'alar tugaydi. Konkurs 
 ## Bilib qo'ying
 
 - Bitta brauzer, bitta raqam va bitta ism-familiya bir marta qatnashadi (ism qoidasini Sozlamalarda o'chirish mumkin). Raqam SMS bilan tasdiqlanmaydi: sovg'ani berishdan oldin raqamga qo'ng'iroq qiling va kodni so'rang.
-- Logotip hozircha SVG (`src/components/Logo.tsx`), rasmiy faylga almashtiriladi.
+- Qoidalar va maxfiylik matni: `src/lib/i18n.tsx` (`rules`, `privacy`).

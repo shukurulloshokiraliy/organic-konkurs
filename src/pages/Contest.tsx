@@ -139,6 +139,7 @@ export default function Contest() {
       <section className="rules">
         <h2>{t.rulesTitle}</h2>
         <ul>{t.rules.map((r) => <li key={r}>{r}</li>)}{contest.data?.ends_at && !contest.data.ended && <li>{t.until(formatDateTime(contest.data.ends_at).slice(0, 10))}</li>}</ul>
+        <details><summary>{t.privacyTitle}</summary>{t.privacy.map((p) => <p key={p}>{p}</p>)}</details>
       </section>
 
       <footer>
