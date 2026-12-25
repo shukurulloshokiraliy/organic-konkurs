@@ -102,11 +102,15 @@ export default function Contest() {
         ) : failed ? (
           <div className="notice"><p>{t.loadError}</p><button className="go" onClick={() => { void contest.refetch(); void mine.refetch(); }}>{t.retry}</button></div>
         ) : !open && phase === 'idle' ? (
-          <div className="notice">
-            <h1>{contest.data.is_open ? t.soldOutTitle : contest.data.ended ? t.endedTitle : t.soonTitle}</h1>
-            <p>{contest.data.ended || contest.data.is_open ? t.endedText : t.closedText}</p>
-            <a className="go" href={TELEGRAM} target="_blank" rel="noreferrer"><Send /> Telegram</a>
-          </div>
+          <>
+            <div className="intro">
+              <h1>{contest.data.is_open ? t.soldOutTitle : contest.data.ended ? t.endedTitle : t.soonTitle}</h1>
+              <p>{contest.data.ended || contest.data.is_open ? t.endedText : t.closedText}</p>
+            </div>
+            {/* Yopiq paytda o'yin faqat ko'rinadi, bosilmaydi */}
+            {prizes.length > 0 && <div className="stage" inert><Game prizes={prizes} won={null} phase="idle" choice={0} disabled onStart={start} onFinish={finished} /></div>}
+            <div className="action"><a className="go" href={TELEGRAM} target="_blank" rel="noreferrer"><Send /> Telegram</a></div>
+          </>
         ) : (
           <>
             <div className="intro"><h1>{g.title}</h1><p>{g.lead}</p></div>

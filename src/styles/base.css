@@ -1,6 +1,7 @@
-/* Organic Green: brend yashili, yosh barg rangi va issiqxona chirog'ining pushtisi */
+/* Organic Green: qaymoq fon, brend yashili va issiqxona chirog'ining pushtisi */
 :root {
-  --sprout: #c6ea66;
+  --cream: #fcf7ea;
+  --cream-2: #f1e7cf;
   --sprout-2: #dff3a4;
   --forest: #1b5e3e;
   --forest-deep: #0b3b25;
@@ -18,7 +19,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body, h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
 ul { padding: 0; list-style: none; }
-body { font: 400 16px/1.5 var(--font); color: var(--ink); background: var(--sprout); -webkit-font-smoothing: antialiased; }
+body { font: 400 16px/1.5 var(--font); color: var(--ink); background: var(--cream); -webkit-font-smoothing: antialiased; }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; touch-action: manipulation; }
 button:disabled { cursor: default; }

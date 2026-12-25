@@ -87,7 +87,7 @@
 .state[data-open='true'] { border-color: var(--pink); }
 .state h2 { font-size: 32px; }
 
-.login { display: grid; place-items: center; align-content: center; gap: 20px; padding: 20px; background: var(--sprout); }
+.login { display: grid; place-items: center; align-content: center; gap: 20px; padding: 20px; background: var(--cream); }
 .login form { width: min(380px, 100%); display: grid; gap: 16px; }
 .login h1 { font: 800 32px/1.1 var(--font); color: var(--forest-deep); }
 .login label { display: grid; gap: 6px; }
